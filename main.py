@@ -6,7 +6,7 @@ def main():
     temp = None
 
     while(i < len(s)):
-        print(s[i])
+        
         match s[i]:
             case '<': # Move backward
                 if(tp == 0):
@@ -45,13 +45,15 @@ def forward(s, i):
     Moves the loop foward to skip it
     """
     ops = 0
-    temp = i
+    temp = i + 1
     while(temp < len(s)):
         if(s[temp] == "["):
             ops += 1
         elif(s[temp] == "]"):
-            if(ops == 0): return temp
-            ops -= 1
+            if(ops == 0): 
+                return temp
+            else:
+                ops -= 1
         temp += 1
     return temp
 
@@ -60,13 +62,15 @@ def backward(s, i):
     Moves the loop backwards to repeat
     """
     ops = 0
-    temp = i
-    while(temp < len(s)):
+    temp = i - 1
+    while temp > -1:
         if(s[temp] == "]"):
             ops += 1
         elif(s[temp] == "["):
-            if(ops == 0): return temp
-            ops -= 1
+            if(ops == 0): 
+                return temp
+            else: 
+                ops -= 1
         temp -= 1
     return temp
 
