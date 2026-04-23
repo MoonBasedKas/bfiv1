@@ -19,10 +19,13 @@ def main():
                     tape.append(0)
             case '+': #inc
                 tape[tp] += 1
+                tape[tp] %= 256
             case '-': #dec
                 tape[tp] -= 1
+                if tape[tp] < 0:
+                    tape[tp] = 255
             case '.': #print
-                print(tape[tp])
+                print(char(tape[tp]))
             case ',': # input
                 temp = input()
                 tape[tp] = int (temp)
