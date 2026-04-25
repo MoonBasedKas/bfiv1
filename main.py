@@ -1,7 +1,7 @@
 import sys
 
 def main():
-    if l
+
     i = 0
     tape = [0]
     tp = 0
