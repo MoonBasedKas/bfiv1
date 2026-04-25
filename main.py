@@ -1,8 +1,16 @@
+import sys
+
 def main():
+    if l
     i = 0
     tape = [0]
     tp = 0
-    s = input("Enter a command: ")
+    if len(sys.argv) > 1:
+        fp = open(sys.argv[1])
+        s = fp.read()
+        fp.close
+    else:
+        s = input("Enter a command: ")
     temp = None
 
     while(i < len(s)):
