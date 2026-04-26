@@ -33,7 +33,7 @@ def main():
                 if tape[tp] < 0:
                     tape[tp] = 255
             case '.': #print
-                print(char(tape[tp]))
+                print(chr(tape[tp]), end='')
             case ',': # input
                 temp = input()
                 tape[tp] = int (temp)
